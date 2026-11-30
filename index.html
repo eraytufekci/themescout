@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThemeScout — Shopify Theme Code Search (Unlimited, Zero Credits)</title>
+  <meta name="description" content="Search across all Shopify theme Liquid, CSS, JS, and JSON files locally with zero pay-per-search credits and zero iframe glitches. By ErAI Studio." />
+  <link rel="icon" type="image/png" href="assets/icon128.png" />
+  <style>
+    :root { --bg:#0b1120; --surface:#111827; --border:#263248; --text:#f1f5f9; --muted:#94a3b8; --emerald:#10b981; --amber:#f59e0b; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; line-height:1.6; }
+    a { color:#6ee7b7; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .container { max-width:1020px; margin:0 auto; padding:0 24px; }
+    nav { border-bottom:1px solid var(--border); padding:18px 0; background:rgba(11,17,32,0.85); position:sticky; top:0; backdrop-filter:blur(10px); z-index:20; }
+    .nav-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:18px; color:#fff; text-decoration:none; }
+    .brand img { width:34px; height:34px; border-radius:8px; }
+    .nav-links { display:flex; gap:22px; font-size:14px; }
+    .nav-links a { color:var(--muted); }
+    .hero { padding:68px 0 48px; text-align:center; }
+    .pill { display:inline-flex; padding:6px 14px; border-radius:999px; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.35); color:#34d399; font-size:13px; font-weight:600; margin-bottom:20px; }
+    h1 { font-size:clamp(32px,5vw,52px); font-weight:800; line-height:1.12; max-width:780px; margin:0 auto 18px; color:#fff; }
+    .hero-sub { font-size:18px; color:var(--muted); max-width:650px; margin:0 auto 30px; }
+    .cta-row { display:flex; justify-content:center; flex-wrap:wrap; gap:14px; margin-bottom:44px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 24px; border-radius:10px; font-weight:700; font-size:15px; text-decoration:none !important; }
+    .btn-pro { background:linear-gradient(135deg,#f59e0b 0%,#d97706 100%); color:#0b1120; }
+    .btn-outline { background:var(--surface); border:1px solid var(--border); color:var(--text); }
+    .hero-img-wrap { border-radius:16px; overflow:hidden; border:1px solid var(--border); box-shadow:0 24px 60px rgba(0,0,0,0.55); }
+    .hero-img-wrap img { display:block; width:100%; height:auto; }
+    section { padding:56px 0; }
+    h2 { font-size:28px; font-weight:800; text-align:center; margin-bottom:12px; color:#fff; }
+    .section-sub { text-align:center; color:var(--muted); max-width:600px; margin:0 auto 36px; font-size:15.5px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:18px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { font-size:17px; font-weight:700; margin-bottom:8px; color:#fff; }
+    .card p { font-size:14px; color:var(--muted); }
+    .pricing-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px; max-width:780px; margin:0 auto; }
+    .price-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:28px; display:flex; flex-direction:column; gap:14px; }
+    .price-card.featured { border-color:rgba(245,158,11,0.6); background:linear-gradient(180deg,rgba(245,158,11,0.08) 0%,var(--surface) 45%); }
+    .price-tier { font-size:14px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#6ee7b7; }
+    .price-card.featured .price-tier { color:#fbbf24; }
+    .price-amount { font-size:38px; font-weight:800; color:#fff; }
+    .price-amount span { font-size:15px; font-weight:500; color:var(--muted); }
+    .check-list { list-style:none; display:flex; flex-direction:column; gap:9px; font-size:14px; color:#e2e8f0; margin-bottom:10px; }
+    .check-list li::before { content:"✓ "; color:var(--emerald); font-weight:800; }
+    footer { border-top:1px solid var(--border); padding:32px 0; margin-top:24px; color:var(--muted); font-size:13.5px; }
+    .footer-inner { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; }
+    .footer-links { display:flex; gap:20px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="assets/icon128.png" alt="ThemeScout logo" />
+        <span>ThemeScout</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <div class="pill">Zero Pay-Per-Search Credits • 100% Local in Browser</div>
+      <h1>Search Any Shopify Theme Instantly.</h1>
+      <p class="hero-sub">
+        Find any Liquid snippet, CSS class, JS handler, or JSON setting across your entire Shopify theme — live in Shopify Admin or offline from a theme ZIP.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_wmoRJTIo3yk2Ey7hHhDjbhyvXo6Z2orvarlqx3pL8Y2" target="_blank" rel="noopener noreferrer">
+          Get ThemeScout Pro — $14.99 One-Time
+        </a>
+        <a class="btn btn-outline" href="#pricing">Compare Free vs. Pro</a>
+      </div>
+      <div class="hero-img-wrap">
+        <img src="assets/screenshot-hero-1280x800.png" alt="ThemeScout Shopify Theme Code Search Preview" />
+      </div>
+    </header>
+
+    <section id="features">
+      <h2>Built for Shopify Developers &amp; Store Owners</h2>
+      <p class="section-sub">Stop paying per-search credits or fighting broken Admin iframes.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Zero Iframe Breakage</h3>
+          <p>Mounts inside an isolated Shadow DOM floating drawer (<code>Ctrl+Shift+F</code>) so Shopify Admin layouts and code editors stay 100% untouched.</p>
+        </div>
+        <div class="card">
+          <h3>Offline Theme .zip Search</h3>
+          <p>Drop any downloaded Shopify theme backup <code>.zip</code> directly into the popup to search all Liquid, CSS, JS, and JSON files locally in milliseconds.</p>
+        </div>
+        <div class="card">
+          <h3>Regex &amp; Extension Filters</h3>
+          <p>Filter matches by <code>.liquid</code>, <code>.css</code>, <code>.js</code>, <code>.json</code>, or <code>.svg</code> with Regex, Case-Sensitive, and Whole-Word modes.</p>
+        </div>
+        <div class="card">
+          <h3>Agency Audit Exports</h3>
+          <p>Export all search matches (file, line, column, code snippet) directly to UTF-8 CSV or structured JSON for client audits and theme migrations.</p>
+        </div>
+        <div class="card">
+          <h3>1-Click Jump to File</h3>
+          <p>Click any search match in Shopify Admin to jump directly to that exact theme file inside the code editor.</p>
+        </div>
+        <div class="card">
+          <h3>100% Private &amp; Local</h3>
+          <p>Your store code never leaves your machine. No external backend servers, no analytics, and no pay-per-search credit tokens.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>No Pay-Per-Search Credits. No Subscriptions.</h2>
+      <p class="section-sub">Start free with 25 searches/day, or unlock unlimited lifetime Pro for a single $14.99 payment.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-tier">Free Forever</div>
+          <div class="price-amount">$0 <span>/ forever</span></div>
+          <ul class="check-list">
+            <li>Up to 25 full-theme code searches per day</li>
+            <li>Live Shopify Admin Shadow DOM drawer (<code>Ctrl+Shift+F</code>)</li>
+            <li>Offline Shopify theme <code>.zip</code> search</li>
+            <li>1-click jump to matched theme file</li>
+          </ul>
+        </div>
+        <div class="price-card featured">
+          <div class="price-tier">ThemeScout Pro</div>
+          <div class="price-amount">$14.99 <span>one-time</span></div>
+          <ul class="check-list">
+            <li><strong>Unlimited</strong> full-theme code searches forever</li>
+            <li><strong>Regex, Case-Sensitive &amp; Whole-Word</strong> search</li>
+            <li><strong>File Extension Filters</strong> (<code>.liquid</code>, <code>.css</code>, <code>.js</code>, <code>.json</code>)</li>
+            <li><strong>Export Matches to CSV &amp; JSON</strong></li>
+            <li>Lifetime license for up to 5 devices (via Polar.sh)</li>
+          </ul>
+          <a class="btn btn-pro" href="https://buy.polar.sh/polar_cl_wmoRJTIo3yk2Ey7hHhDjbhyvXo6Z2orvarlqx3pL8Y2" target="_blank" rel="noopener noreferrer">
+            Buy Lifetime License — $14.99
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 ErAI Studio — ThemeScout</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://buy.polar.sh/polar_cl_wmoRJTIo3yk2Ey7hHhDjbhyvXo6Z2orvarlqx3pL8Y2" target="_blank" rel="noopener noreferrer">Buy Pro</a>
+        <a href="https://github.com/eraytufekci/themescout" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
